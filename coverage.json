@@ -1,0 +1,49 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-28T09:56:32.262Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 2,
+    "implemented": 2,
+    "items": [
+      {
+        "id": "REQ-16",
+        "summary": "Remove the 'EXPLORE' scroll-down indicator (arrow and label) from the bottom of the HeroSection component. This element appears at the bottom of the hero page and should be fully removed.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/HeroSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/HeroSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-17",
+        "summary": "Fix the Navbar header layout so the 'CurrentSteps' logo and site name do not overlap each other or other navbar elements on mobile screens. As seen in the uploaded screenshot, the 'Biomechanical Energy Harvesting' subtitle text is bleeding above the navbar and the logo text is cramped. Ensure the navbar is properly contained, the logo icon and 'CurrentSteps' name are on one line with adequate spacing, and any subtitle or tagline text is either removed from the navbar or positioned correctly so it does not overflow above the fixed header.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Navbar.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Navbar.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/HeroSection.tsx",
+    "frontend/src/components/Navbar.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

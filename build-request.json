@@ -1,0 +1,56 @@
+{
+  "kind": "build_request",
+  "title": "Remove scroll-down indicator and fix navbar overlap on mobile",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-16",
+      "text": "Remove the 'EXPLORE' scroll-down indicator (arrow and label) from the bottom of the HeroSection component. This element appears at the bottom of the hero page and should be fully removed.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "Remove the scroll down"
+        ]
+      },
+      "acceptanceCriteria": [
+        "No scroll-down arrow or 'EXPLORE' label is visible at the bottom of the hero/home page",
+        "The hero section layout adjusts cleanly without the removed element"
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "text": "Fix the Navbar header layout so the 'CurrentSteps' logo and site name do not overlap each other or other navbar elements on mobile screens. As seen in the uploaded screenshot, the 'Biomechanical Energy Harvesting' subtitle text is bleeding above the navbar and the logo text is cramped. Ensure the navbar is properly contained, the logo icon and 'CurrentSteps' name are on one line with adequate spacing, and any subtitle or tagline text is either removed from the navbar or positioned correctly so it does not overflow above the fixed header.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "clean up the header because the name is overlapping as you can see in the image"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On mobile viewports, the navbar logo icon and site name 'CurrentSteps' appear on a single line without overlapping",
+        "No text or element bleeds outside the navbar container or overlaps with page content",
+        "The navbar remains fixed at the top and is fully legible on small screens",
+        "The hamburger menu icon remains visible and properly aligned on the right side"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any files under frontend/src/hooks/ or frontend/src/components/ui/",
+    "Preserve all existing navbar navigation links and routing"
+  ],
+  "nonGoals": [
+    "Redesigning the overall navbar style or color palette",
+    "Changes to any page other than the Hero section and Navbar",
+    "Adding new navigation items"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

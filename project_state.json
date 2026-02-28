@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 11,
+  "summary": "Promotional website for 'Current Steps' — a biomechanical energy-harvesting mat project. The site covers how the mat works, info about the team, the mission/vision, future plans, and an Instagram link. The visual direction is a cute, plant-inspired pastel aesthetic (no neon/electric greens). The site is now being restructured into a multi-page layout (different topics on separate pages). A future goal is to enable mat sales through the site.",
+  "architectural_notes": [
+    "Static promotional website — no backend required initially",
+    "Future e-commerce/sales functionality may be added later",
+    "Interactive virtual garden feature requires canvas drawing and persistent garden state — may need a lightweight backend or localStorage/cloud storage",
+    "Site is being restructured from a single-page layout to a multi-page architecture — each major section becomes its own route/page"
+  ],
+  "known_issues": [
+    "Navbar/header has overlapping text — site name overlaps other elements"
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-create-a-full-page-hero-landing-section-that-introduces-current-steps-with-the-tagline-and-mission-statement-current-steps-transforms-everyday-human-movement-into-clean-sustainable-electrical-energy-include-a-prominent-call-to-action-button-linking-to-the-instagram-current-steps-and-a-visually-engaging-background-that-conveys-energy-and-movement",
+      "title": "Create a full-page hero/landing section that introduces 'Current Steps' with the tagline and mission statement: 'Current Steps transforms everyday human movement into clean, sustainable electrical energy.' Include a prominent call-to-action button linking to the Instagram (@current.steps) and a visually engaging background that conveys energy and movement.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-the-mat-section-that-explains-how-the-biomechanical-energy-harvesting-mat-works-walking-on-the-mat-generates-electricity-via-piezoelectric-technology-include-key-product-details-suitable-for-schools-offices-gyms-and-public-spaces-can-power-devices-like-lights-phones-and-sensors-and-uses-locally-sourced-materials-where-possible",
+      "title": "Create an 'About the Mat' section that explains how the biomechanical energy-harvesting mat works — walking on the mat generates electricity via piezoelectric technology. Include key product details: suitable for schools, offices, gyms, and public spaces; can power devices like lights, phones, and sensors; and uses locally sourced materials where possible.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-target-market-section-showcasing-the-three-primary-audiences-for-current-steps-1-schools-integrating-sustainability-initiatives-2-fitness-centers-and-gyms-interested-in-energy-efficient-solutions-3-environmentally-conscious-businesses-seeking-to-reduce-electricity-costs-use-cards-or-icons-to-distinguish-each-segment",
+      "title": "Create a 'Target Market' section showcasing the three primary audiences for Current Steps: (1) Schools integrating sustainability initiatives, (2) Fitness centers and gyms interested in energy-efficient solutions, (3) Environmentally conscious businesses seeking to reduce electricity costs. Use cards or icons to distinguish each segment.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-future-plans-section-outlining-the-roadmap-for-current-steps-finalizing-data-collection-and-prototype-analysis-refining-the-mat-to-maximize-energy-output-and-durability-scaling-up-for-higher-traffic-areas-exploring-flexible-polymers-and-advanced-piezoelectric-materials-and-the-long-term-goal-of-providing-practical-biomechanical-energy-harvesting-in-everyday-settings",
+      "title": "Create a 'Future Plans' section outlining the roadmap for Current Steps: finalizing data collection and prototype analysis, refining the mat to maximize energy output and durability, scaling up for higher-traffic areas, exploring flexible polymers and advanced piezoelectric materials, and the long-term goal of providing practical biomechanical energy harvesting in everyday settings.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-the-team-section-for-the-people-who-built-current-steps-include-placeholder-team-member-cards-name-role-short-bio-placeholder-that-can-be-updated-later-add-a-brief-narrative-about-the-project-s-origin-as-a-prototype-and-the-team-s-goal-to-promote-eco-friendly-energy-solutions",
+      "title": "Create an 'About the Team' section for the people who built Current Steps. Include placeholder team member cards (name, role, short bio placeholder) that can be updated later. Add a brief narrative about the project's origin as a prototype and the team's goal to promote eco-friendly energy solutions.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-persistent-footer-and-or-floating-social-link-that-prominently-displays-the-instagram-handle-current-steps-with-a-direct-link-to-https-www-instagram-com-current-steps-include-the-instagram-logo-icon-the-footer-should-also-include-the-business-name-current-steps-and-a-brief-tagline",
+      "title": "Add a persistent footer and/or floating social link that prominently displays the Instagram handle @current.steps with a direct link to https://www.instagram.com/current.steps. Include the Instagram logo icon. The footer should also include the business name 'Current Steps' and a brief tagline.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-visual-theme-across-the-entire-site-use-a-dark-background-with-electric-green-and-bright-white-accents-evoking-energy-sustainability-and-technology-use-bold-modern-sans-serif-typography-for-headings-and-clean-legible-body-text-sections-should-alternate-between-dark-and-slightly-lighter-backgrounds-for-visual-rhythm-subtle-animated-electricity-or-pulse-effects-can-be-used-sparingly-as-decorative-elements",
+      "title": "Apply a cohesive visual theme across the entire site: use a dark background with electric green and bright white accents, evoking energy, sustainability, and technology. Use bold modern sans-serif typography for headings and clean legible body text. Sections should alternate between dark and slightly lighter backgrounds for visual rhythm. Subtle animated electricity or pulse effects can be used sparingly as decorative elements.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-the-generated-static-image-assets-hero-background-mat-illustration-section-background-from-frontend-public-assets-generated-throughout-the-appropriate-sections-of-the-site",
+      "title": "Render the generated static image assets (hero background, mat illustration, section background) from frontend/public/assets/generated throughout the appropriate sections of the site.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-restyle-the-entire-site-with-a-more-fun-and-cute-visual-direction-introduce-rounded-corners-softer-card-shapes-friendly-hand-drawn-or-bubbly-accent-elements-playful-hover-micro-animations-bounces-wiggles-gentle-pops-and-warmer-tinted-surfaces-alongside-the-existing-electric-green-palette-typography-should-feel-energetic-but-approachable-slightly-rounder-or-friendlier-font-weights-for-headings-decorative-elements-like-sparkles-small-lightning-bolt-icons-and-wavy-dividers-between-sections-should-replace-sharp-geometric-ones-the-overall-mood-should-shift-from-purely-industrial-tech-to-lively-and-inviting-while-still-communicating-sustainability-and-energy",
+      "title": "Restyle the entire site with a more fun and cute visual direction: introduce rounded corners, softer card shapes, friendly hand-drawn or bubbly accent elements, playful hover micro-animations (bounces, wiggles, gentle pops), and warmer tinted surfaces alongside the existing electric green palette. Typography should feel energetic but approachable — slightly rounder or friendlier font weights for headings. Decorative elements like sparkles, small lightning bolt icons, and wavy dividers between sections should replace sharp geometric ones. The overall mood should shift from purely industrial/tech to lively and inviting, while still communicating sustainability and energy.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-support-join-section-to-the-page-between-the-future-plans-section-and-the-team-section-that-invites-visitors-to-get-involved-with-current-steps-include-two-distinct-calls-to-action-1-a-join-the-community-card-encouraging-people-to-follow-on-instagram-current-steps-and-stay-updated-and-2-a-support-the-project-card-inviting-people-to-spread-the-word-share-the-mission-or-reach-out-via-instagram-dm-both-cards-should-feature-friendly-copy-relevant-icons-and-prominent-styled-cta-buttons-the-section-heading-should-read-support-join-us-and-include-a-short-paragraph-inviting-the-community-to-be-part-of-the-movement",
+      "title": "Add a 'Support & Join' section to the page (between the Future Plans section and the Team section) that invites visitors to get involved with Current Steps. Include two distinct calls to action: (1) a 'Join the Community' card encouraging people to follow on Instagram (@current.steps) and stay updated, and (2) a 'Support the Project' card inviting people to spread the word, share the mission, or reach out via Instagram DM. Both cards should feature friendly copy, relevant icons, and prominent styled CTA buttons. The section heading should read 'Support & Join Us' and include a short paragraph inviting the community to be part of the movement.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-restyle-the-entire-site-with-a-plant-inspired-pastel-color-palette-remove-all-neon-electric-and-bright-green-colors-replace-them-with-soft-earthy-pastels-sage-green-moss-warm-cream-dusty-rose-soft-lavender-and-muted-terracotta-tones-update-all-backgrounds-text-cards-buttons-dividers-and-decorative-elements-to-use-only-this-pastel-nature-palette-retain-the-cute-rounded-shapes-playful-micro-animations-and-friendly-typography-from-the-previous-restyle-but-shift-the-mood-from-electric-tech-to-gentle-earthy-and-botanical",
+      "title": "Restyle the entire site with a plant-inspired pastel color palette. Remove all neon, electric, and bright green colors. Replace them with soft earthy pastels: sage green, moss, warm cream, dusty rose, soft lavender, and muted terracotta tones. Update all backgrounds, text, cards, buttons, dividers, and decorative elements to use only this pastel nature palette. Retain the cute rounded shapes, playful micro-animations, and friendly typography from the previous restyle, but shift the mood from electric/tech to gentle, earthy, and botanical.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-new-full-page-virtual-garden-route-section-accessible-from-the-navbar-as-our-garden-where-visitors-can-draw-a-flower-using-a-simple-canvas-based-drawing-tool-and-then-plant-it-in-a-shared-virtual-garden-display-the-drawing-tool-should-offer-a-color-palette-of-pastel-colors-a-few-brush-sizes-and-an-eraser-once-the-user-is-happy-with-their-flower-a-plant-it-button-submits-the-drawing-and-places-it-as-a-small-tile-in-a-scrollable-community-garden-grid-below-planted-flowers-should-persist-in-memory-for-the-session-and-be-displayed-in-a-cheerful-garden-layout-with-soft-grass-soil-background-aesthetic-include-a-friendly-heading-like-our-little-garden-and-short-copy-inviting-visitors-to-draw-and-plant-their-own-flower",
+      "title": "Create a new full-page 'Virtual Garden' route/section (accessible from the navbar as 'Our Garden') where visitors can draw a flower using a simple canvas-based drawing tool and then plant it in a shared virtual garden display. The drawing tool should offer: a color palette of pastel colors, a few brush sizes, and an eraser. Once the user is happy with their flower, a 'Plant It! 🌱' button submits the drawing and places it as a small tile in a scrollable community garden grid below. Planted flowers should persist in-memory for the session and be displayed in a cheerful garden layout with soft grass/soil background aesthetic. Include a friendly heading like 'Our Little Garden 🌸' and short copy inviting visitors to draw and plant their own flower.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-all-existing-site-images-hero-background-mat-illustration-section-backgrounds-to-reflect-the-new-plant-vibes-pastel-aesthetic-soft-natural-tones-botanical-textures-gentle-foliage-or-leaf-motifs-replacing-any-electric-neon-visual-elements-from-the-previous-generated-assets",
+      "title": "Update all existing site images (hero background, mat illustration, section backgrounds) to reflect the new plant-vibes pastel aesthetic — soft natural tones, botanical textures, gentle foliage or leaf motifs — replacing any electric/neon visual elements from the previous generated assets.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-third-team-member-card-from-the-about-the-team-section-in-teamsection-tsx-the-section-should-display-only-two-team-member-cards-after-this-change",
+      "title": "Remove the third team member card from the About the Team section in TeamSection.tsx. The section should display only two team member cards after this change.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-restructure-the-site-from-a-single-page-scrolling-layout-into-a-multi-page-react-router-application-each-major-topic-should-become-its-own-route-and-page-home-hero-about-the-mat-target-market-future-plans-team-support-join-and-our-garden-virtual-garden-the-navbar-should-update-its-links-to-navigate-to-these-routes-instead-of-scrolling-to-anchor-sections-the-footer-quick-navigation-links-should-also-point-to-the-new-routes",
+      "title": "Restructure the site from a single-page scrolling layout into a multi-page React Router application. Each major topic should become its own route and page: Home (Hero), About the Mat, Target Market, Future Plans, Team, Support & Join, and Our Garden (Virtual Garden). The Navbar should update its links to navigate to these routes instead of scrolling to anchor sections. The Footer quick-navigation links should also point to the new routes.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-explore-scroll-down-indicator-arrow-and-label-from-the-bottom-of-the-herosection-component-this-element-appears-at-the-bottom-of-the-hero-page-and-should-be-fully-removed",
+      "title": "Remove the 'EXPLORE' scroll-down indicator (arrow and label) from the bottom of the HeroSection component. This element appears at the bottom of the hero page and should be fully removed.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-navbar-header-layout-so-the-currentsteps-logo-and-site-name-do-not-overlap-each-other-or-other-navbar-elements-on-mobile-screens-as-seen-in-the-uploaded-screenshot-the-biomechanical-energy-harvesting-subtitle-text-is-bleeding-above-the-navbar-and-the-logo-text-is-cramped-ensure-the-navbar-is-properly-contained-the-logo-icon-and-currentsteps-name-are-on-one-line-with-adequate-spacing-and-any-subtitle-or-tagline-text-is-either-removed-from-the-navbar-or-positioned-correctly-so-it-does-not-overflow-above-the-fixed-header",
+      "title": "Fix the Navbar header layout so the 'CurrentSteps' logo and site name do not overlap each other or other navbar elements on mobile screens. As seen in the uploaded screenshot, the 'Biomechanical Energy Harvesting' subtitle text is bleeding above the navbar and the logo text is cramped. Ensure the navbar is properly contained, the logo icon and 'CurrentSteps' name are on one line with adequate spacing, and any subtitle or tagline text is either removed from the navbar or positioned correctly so it does not overflow above the fixed header.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Hero/landing section introducing Current Steps and the energy-generating mat concept",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "About the mat section explaining how biomechanical energy harvesting works",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "About the team/people who made the mat",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Mission statement and future plans section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Instagram link/social media integration (@current.steps)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Target market and use-cases section (schools, gyms, offices, public spaces)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Add a 'Support and Join' section for community engagement or sign-ups",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Restyle site with plant-vibes pastel color palette — remove neon/electric greens, use soft earthy pastels and nature-inspired tones",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Add an interactive virtual garden page where visitors can draw a flower and plant it in a shared community garden",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Remove the third team member card from the About the Team section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Restructure the site into a multi-page layout — each major topic (About the Mat, Target Market, Future Plans, Team, Support & Join, Virtual Garden) should be its own separate page accessible from the navbar",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Remove the scroll-down indicator from the landing/hero page",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Fix header layout — clean up overlapping site name/logo in the navbar",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Current Steps",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

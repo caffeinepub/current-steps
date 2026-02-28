@@ -1,0 +1,39 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Remove scroll-down indicator and fix navbar overlap on mobile",
+  "requirements": [
+    {
+      "id": "REQ-16",
+      "summary": "Remove the 'EXPLORE' scroll-down indicator from the bottom of the HeroSection component",
+      "acceptanceCriteria": [
+        "No scroll-down arrow or 'EXPLORE' label is visible at the bottom of the hero/home page",
+        "The hero section layout adjusts cleanly without the removed element"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Remove the 'EXPLORE' scroll-down indicator element (arrow and label) from the bottom of the hero section. Update the component's JSX to eliminate this UI element entirely, and adjust any related spacing or layout styles to ensure the hero section remains visually balanced without the indicator."
+        }
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "summary": "Fix navbar layout to prevent logo and text overlap on mobile screens",
+      "acceptanceCriteria": [
+        "On mobile viewports, the navbar logo icon and site name 'CurrentSteps' appear on a single line without overlapping",
+        "No text or element bleeds outside the navbar container or overlaps with page content",
+        "The navbar remains fixed at the top and is fully legible on small screens",
+        "The hamburger menu icon remains visible and properly aligned on the right side"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navbar.tsx",
+          "operation": "modify",
+          "description": "Fix the navbar layout to prevent the 'Biomechanical Energy Harvesting' subtitle text from bleeding above the navbar container and to prevent logo/site name cramping on mobile screens. Remove or reposition any subtitle/tagline text that appears outside the main navbar container. Ensure the logo icon and 'CurrentSteps' site name fit on a single line with adequate spacing using responsive flexbox or grid layout with appropriate gap values. Add mobile-specific padding and font-size adjustments to prevent text overflow. Verify the navbar height is sufficient to contain all elements and that the fixed positioning works correctly on small viewports. Preserve all existing navigation links, routing, and the hamburger menu functionality."
+        }
+      ]
+    }
+  ]
+}

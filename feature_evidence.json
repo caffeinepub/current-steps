@@ -1,0 +1,43 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-remove-the-explore-scroll-down-indicator-arrow-and-label-from-the-bottom-of-the-herosection-component-this-element-appears-at-the-bottom-of-the-hero-page-and-should-be-fully-removed",
+      "featureTitle": "Remove the 'EXPLORE' scroll-down indicator (arrow and label) from the bottom of the HeroSection component. This element appears at the bottom of the hero page and should be fully removed.",
+      "files": [
+        "frontend/src/components/HeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "blob-storage@4.0.0"
+      ],
+      "testIds": [
+        "REQ-16"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-fix-the-navbar-header-layout-so-the-currentsteps-logo-and-site-name-do-not-overlap-each-other-or-other-navbar-elements-on-mobile-screens-as-seen-in-the-uploaded-screenshot-the-biomechanical-energy-harvesting-subtitle-text-is-bleeding-above-the-navbar-and-the-logo-text-is-cramped-ensure-the-navbar-is-properly-contained-the-logo-icon-and-currentsteps-name-are-on-one-line-with-adequate-spacing-and-any-subtitle-or-tagline-text-is-either-removed-from-the-navbar-or-positioned-correctly-so-it-does-not-overflow-above-the-fixed-header",
+      "featureTitle": "Fix the Navbar header layout so the 'CurrentSteps' logo and site name do not overlap each other or other navbar elements on mobile screens. As seen in the uploaded screenshot, the 'Biomechanical Energy Harvesting' subtitle text is bleeding above the navbar and the logo text is cramped. Ensure the navbar is properly contained, the logo icon and 'CurrentSteps' name are on one line with adequate spacing, and any subtitle or tagline text is either removed from the navbar or positioned correctly so it does not overflow above the fixed header.",
+      "files": [
+        "frontend/src/components/Navbar.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "blob-storage@4.0.0"
+      ],
+      "testIds": [
+        "REQ-17"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
